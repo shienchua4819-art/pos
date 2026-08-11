@@ -1,0 +1,40 @@
+body {
+    background-color: #f4f6f9;
+}
+.login-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+}
+.login-card {
+    width: 100%;
+    max-width: 380px;
+}
+.pos-cart-table td, .pos-cart-table th {
+    vertical-align: middle;
+}
+.product-tile {
+    cursor: pointer;
+    transition: transform .1s ease-in-out;
+}
+.product-tile:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,.08);
+}
+.qty-btn {
+    width: 28px;
+}
+#grandTotalBox {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+.receipt-preview {
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+    max-width: 320px;
+    margin: 0 auto;
+}
+.badge-status-active { background-color: #198754; }
+.badge-status-inactive { background-color: #6c757d; }
